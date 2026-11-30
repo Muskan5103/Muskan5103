@@ -1,3 +1,10 @@
+
+<p align="center">
+  <img src="muskan_github_banner.png" width="100%" alt="Muskan Mahajan - Full Stack Python Developer"/>
+</p>
+
+---
+
 # 👋 Hey there! I'm Muskan Mahajan
 
 <h3 align="center">
