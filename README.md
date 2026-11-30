@@ -29,6 +29,7 @@
 
 ---
 
+
 ## 🌟 Featured Projects
 
 ### 🚀 1. [SmartResolve AI](https://github.com/Muskan5103/SmartResolveAI)
@@ -48,6 +49,7 @@ Machine learning-based loan prediction.
 
 ### 💼 6. [Portfolio Website](https://github.com/Muskan5103/Portfolio)
 Personal developer portfolio.
+
 
 ---
 
