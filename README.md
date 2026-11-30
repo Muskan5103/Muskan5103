@@ -31,23 +31,23 @@
 
 ## 🌟 Featured Projects
 
-### 1. SmartResolve AI
+### 🚀 1. [SmartResolve AI](https://github.com/Muskan5103/SmartResolveAI)
 AI-powered complaint management system.
 
-### 2. CareerMatch AI
+### 🤖 2. [CareerMatch AI](https://github.com/Muskan5103/CareerMatchAI)
 AI-based resume analysis and job matching platform.
 
-### 3. RailMeal
+### 🍽️ 3. [RailMeal](https://github.com/Muskan5103/RailMeal)
 Train food ordering and delivery platform.
 
-### 4. Trek Ready
+### 🏕️ 4. [Trek Ready](https://github.com/Muskan5103/Travelling-Equipment-Store)
 Travel equipment e-commerce application.
 
-### 5. Loan Prediction System
-Machine learning-based loan prediction application.
+### 📊 5. [Loan Prediction System](https://github.com/Muskan5103/loan_prediction_project)
+Machine learning-based loan prediction.
 
-### 6. Portfolio Website
-Personal portfolio showcasing my development skills and projects.
+### 💼 6. [Portfolio Website](https://github.com/Muskan5103/Portfolio)
+Personal developer portfolio.
 
 ---
 
