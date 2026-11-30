@@ -64,21 +64,19 @@ Personal developer portfolio.
 
 ---
 
+
 ## 🤝 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/Muskan5103">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/muskan-mahajan-a70209252/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
----
-
 <p align="center">
-  ⭐ Thanks for visiting my profile! 
-  <br/>
-  <b>Let's build something amazing together.</b> 🚀
+  💼 Feel free to connect with me for collaboration and opportunities!
 </p>
+
